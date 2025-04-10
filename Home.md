@@ -105,3 +105,5 @@ Chinese has four tones. Hànyǔ Pīnyīn spells them out. This is my gospel.
 While PīnyīnAbcSort would be linguistically accurate, it's not fit for technical use. Diacritics can break URLs, aren’t allowed in most programming identifiers, and may cause issues in older or non-ASCII-safe systems. Sad, but acceptable—as an exception due to technical limitations. Confucius says: blind passion fades, passion that's guided by reason endures. 
 
 Confucius also says: passion burns like fire, few add tone marks.
+
+![](https://www.alfonsgrabher.com/wp-content/uploads/2025/04/confuzius.jpg)
