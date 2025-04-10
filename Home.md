@@ -1,3 +1,5 @@
+# Differences in word order between PinyinAbcSort and the ABC Chinese-English Dictionary
+
 # 1. One Latin alphabet, two roads
 
 In the esteemed ABC Chinese–English Comprehensive Dictionary published by the University of Hawai‘i Press, word order follows a Western alphabetical principle, quite strictly so: entries are sorted primarily by the base letters of the Latin alphabet, with Pīnyīn diacritics merely considered as tie-breakers when the base spellings are otherwise identical.
