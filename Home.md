@@ -72,9 +72,9 @@ Alphabetization isn’t neutral—it's a design decision. Languages which use an
 
 This distinction touches on:
 
-* Linguistic integrity: Does the order reflect how Chinese is actually pronounced?
-* Standard vs. practical: Should sorting reflect technical accuracy or acedemic tradition?
-* Cognitive ergonomics: What’s easier or more natural to search for?
+* Does the order reflect how Chinese is actually pronounced?
+* Should sorting reflect technical accuracy or acedemic tradition?
+* What’s easier or more natural to search for?
 
 # 3. Personal Commentary
 
@@ -90,15 +90,17 @@ _**From hereafter I will use Hànyǔ Pīnyīn as a complete replacement for Chin
 
 ## Where does my passion come from?
 
-My passion comes from nearly two decades of being shamed, ridiculed, corrected, and condescended, as a “lǎowài”, a perpetual foreigner, deemed incapable of grasping one fundamental truth: that Mandarin has four tones. I've spent thousands of hours, and thousands of dollars, trying to learn Mandarin in every imaginable setting. And yet, I failed spectacularly and almost completly, and nearly every teacher I’ve encountered begins with the same refrain:
+My passion comes from nearly two decades of being shamed, ridiculed, corrected, and condescended, as a “lǎowài”, a perpetual foreigner, deemed incapable of grasping one fundamental truth: that Mandarin has four tones.
 
-“Your pronunciation is wrong. Chinese has four tones.”
+I've spent thousands of hours, and thousands of dollars, trying to learn Mandarin in every imaginable setting. And yet, I failed spectacularly, miserably and almost completely, and nearly every teacher I’ve encountered did sing the same refrain:
+
+_“Your pronunciation is wrong. Chinese has four tones. You need to learn this first.”_
 
 Ironically, the very script they use for teaching Chinese, and rely on themselves — Chinese characters — offers little to no tonal guidance. In contrast, Hànyǔ Pīnyīn not only represents the four tones — it excels at doing so. And yet, most teachers I’ve met cannot read Hànyǔ Pīnyīn with ease. They shy away from it, downplay its significance, try to talk me out of it — even though it encodes tone with precision and elegance.
 
-Anyone who has read the official standard (GB/T 16159–2012) or any major scholarly treatment of Hànyǔ Pīnyīn will know how much care is given to name spelling, how meticulously tone rules are applied in personal and place names. And yet, many of the very pioneers of Pīnyīn often spell their own names without diacritics. I find this unacceptable.
+Anyone who has read the official standard (GB/T 16159–2012) or any major scholarly treatment of Hànyǔ Pīnyīn will know how much care is given to the spelling of names, how meticulously tone rules are applied in personal and place names. And yet, many of the very pioneers of Pīnyīn often spell their own names without diacritics. I find this unacceptable.
 
-Chinese has four tones. Hànyǔ Pīnyīn spells them out. This is my gospel.
+Chinese has four tones. This much I have learned. Hànyǔ Pīnyīn spells them out. This is my gospel.
 
 ## The reason why “PinyinAbcSort” can't be spelled “PīnyīnAbcSort”
 
