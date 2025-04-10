@@ -100,7 +100,7 @@ Anyone who has read the official standard (GB/T 16159–2012) or any major schol
 
 Chinese has four tones. Hànyǔ Pīnyīn spells them out. This is my gospel.
 
-## The reason why the PinyinAbcSort-algorithm can't be spelled “PīnyīnAbcSort”: 
+## The reason why PinyinAbcSort can't be spelled PīnyīnAbcSort
 
 While PīnyīnAbcSort would be linguistically accurate, it's not fit for technical use. Diacritics can break URLs, aren’t allowed in most programming identifiers, and may cause issues in older or non-ASCII-safe systems. Sad, but acceptable—as an exception due to technical limitations. Confucius says: blind passion fades, passion that's guided by reason endures. 
 
