@@ -23,6 +23,8 @@ For example:
 * zhuānzhì zhēngzhì
 * zhuānzhìzhǔyì
 
+The same sort order is used by Pleco app (iOS version 3.2.73) when sorting by Pīnyīn.
+
 By contrast, the PinyinAbcSort-algorithm sorts words by the base letters of the Latin alphabet _**while**_ fully respecting each diacritic as a core feature—allowing tones to shape the order from the very beginning, rather than serving merely as secondary tie-breakers. As a result, the same list is arranged as follows:
 
 * zhuānzhí
