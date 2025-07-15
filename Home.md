@@ -80,7 +80,7 @@ This distinction touches on:
 
 # 3. Personal Commentary
 
-Language is highly personal. The way we speak is part of our identity. Therefore, I don't think a choice of roads can be made by mere academic reasoning. Here is my personal commentary on why I designed PinyinAbcSort the way it is.
+Language is highly personal. The way we speak is part of our identity. Therefore, I don't think a choice of roads can be made by mere academic reasoning. Here is my personal commentary on why I designed PinyinStrictSort the way it is.
 
 > “Children learn what they live. Put kids in a class and they will live out their lives in an invisible cage, isolated from their chance at community; interrupt kids with bells and horns all the time and they will learn that nothing is important; force them to plead for the natural right to the toilet and they will become liars and toadies; ridicule them and they will retreat from human association; shame them and they will find a hundred ways to get even.” — John Taylor Gatto, in his book Dumbing Us Down.
 
